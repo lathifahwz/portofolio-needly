@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Needly — Studi Kasus Portofolio UI/UX | Lathifah Widya Zahra (254311035)</title>
+  <meta
+    name="description"
+    content="Studi kasus portofolio UI/UX Needly: Platform Promosi UMKM Lokal Madiun menggunakan metode Design Thinking — Kelompok 3, 3B TRPL Politeknik Negeri Madiun."
+  />
+  <link rel="icon" type="image/png" href="assets/Logo.png" />
+
+  <!-- Google Fonts: Plus Jakarta Sans seragam di seluruh halaman -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVBAR (SESUAI REFERENSI PIN NEEDLY) ================= -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-scroll" aria-label="Navigasi fase Design Thinking">
+      <ul class="nav-list">
+        <li>
+          <a href="#profil" class="nav-link active" data-section="profil">
+            <svg class="pin-svg" viewBox="0 0 24 28" fill="none" aria-hidden="true">
+              <path d="M12 1C5.925 1 1 5.925 1 12C1 19.35 12 27 12 27C12 27 23 19.35 23 12C23 5.925 18.075 1 12 1Z" fill="currentColor"/>
+              <path d="M8.9 13.1C8.3 11.4 9.1 8.8 11.2 8.2C13.3 7.6 15.2 8.9 15.3 10.9C15.4 12.6 14.2 13.8 13.1 14.7C12.4 15.2 12.1 15.9 12 16.7C11.4 15.9 11.1 14.9 11.5 13.9C12.1 12.8 13.3 12.2 13.2 11C13.1 10.1 12.2 9.6 11.3 10C10.3 10.4 10.1 11.8 9.8 13.1C9.6 13.9 9.2 13.9 8.9 13.1Z" fill="#F5F1E8"/>
+            </svg>
+            <span>Profil</span>
+          </a>
+        </li>
+        <li>
+          <a href="#empathize" class="nav-link" data-section="empathize">
+            <svg class="pin-svg" viewBox="0 0 24 28" fill="none" aria-hidden="true">
+              <path d="M12 1C5.925 1 1 5.925 1 12C1 19.35 12 27 12 27C12 27 23 19.35 23 12C23 5.925 18.075 1 12 1Z" fill="currentColor"/>
+              <path d="M8.9 13.1C8.3 11.4 9.1 8.8 11.2 8.2C13.3 7.6 15.2 8.9 15.3 10.9C15.4 12.6 14.2 13.8 13.1 14.7C12.4 15.2 12.1 15.9 12 16.7C11.4 15.9 11.1 14.9 11.5 13.9C12.1 12.8 13.3 12.2 13.2 11C13.1 10.1 12.2 9.6 11.3 10C10.3 10.4 10.1 11.8 9.8 13.1C9.6 13.9 9.2 13.9 8.9 13.1Z" fill="#F5F1E8"/>
+            </svg>
+            <span>Empathize</span>
+          </a>
+        </li>
+        <li>
+          <a href="#define" class="nav-link" data-section="define">
+            <svg class="pin-svg" viewBox="0 0 24 28" fill="none" aria-hidden="true">
+              <path d="M12 1C5.925 1 1 5.925 1 12C1 19.35 12 27 12 27C12 27 23 19.35 23 12C23 5.925 18.075 1 12 1Z" fill="currentColor"/>
+              <path d="M8.9 13.1C8.3 11.4 9.1 8.8 11.2 8.2C13.3 7.6 15.2 8.9 15.3 10.9C15.4 12.6 14.2 13.8 13.1 14.7C12.4 15.2 12.1 15.9 12 16.7C11.4 15.9 11.1 14.9 11.5 13.9C12.1 12.8 13.3 12.2 13.2 11C13.1 10.1 12.2 9.6 11.3 10C10.3 10.4 10.1 11.8 9.8 13.1C9.6 13.9 9.2 13.9 8.9 13.1Z" fill="#F5F1E8"/>
+            </svg>
+            <span>Define</span>
+          </a>
+        </li>
+        <li>
+          <a href="#ideate" class="nav-link" data-section="ideate">
+            <svg class="pin-svg" viewBox="0 0 24 28" fill="none" aria-hidden="true">
+              <path d="M12 1C5.925 1 1 5.925 1 12C1 19.35 12 27 12 27C12 27 23 19.35 23 12C23 5.925 18.075 1 12 1Z" fill="currentColor"/>
+              <path d="M8.9 13.1C8.3 11.4 9.1 8.8 11.2 8.2C13.3 7.6 15.2 8.9 15.3 10.9C15.4 12.6 14.2 13.8 13.1 14.7C12.4 15.2 12.1 15.9 12 16.7C11.4 15.9 11.1 14.9 11.5 13.9C12.1 12.8 13.3 12.2 13.2 11C13.1 10.1 12.2 9.6 11.3 10C10.3 10.4 10.1 11.8 9.8 13.1C9.6 13.9 9.2 13.9 8.9 13.1Z" fill="#F5F1E8"/>
+            </svg>
+            <span>Ideate</span>
+          </a>
+        </li>
+        <li>
+          <a href="#prototype" class="nav-link" data-section="prototype">
+            <svg class="pin-svg" viewBox="0 0 24 28" fill="none" aria-hidden="true">
+              <path d="M12 1C5.925 1 1 5.925 1 12C1 19.35 12 27 12 27C12 27 23 19.35 23 12C23 5.925 18.075 1 12 1Z" fill="currentColor"/>
+              <path d="M8.9 13.1C8.3 11.4 9.1 8.8 11.2 8.2C13.3 7.6 15.2 8.9 15.3 10.9C15.4 12.6 14.2 13.8 13.1 14.7C12.4 15.2 12.1 15.9 12 16.7C11.4 15.9 11.1 14.9 11.5 13.9C12.1 12.8 13.3 12.2 13.2 11C13.1 10.1 12.2 9.6 11.3 10C10.3 10.4 10.1 11.8 9.8 13.1C9.6 13.9 9.2 13.9 8.9 13.1Z" fill="#F5F1E8"/>
+            </svg>
+            <span>Prototype</span>
+          </a>
+        </li>
+        <li>
+          <a href="#test" class="nav-link" data-section="test">
+            <svg class="pin-svg" viewBox="0 0 24 28" fill="none" aria-hidden="true">
+              <path d="M12 1C5.925 1 1 5.925 1 12C1 19.35 12 27 12 27C12 27 23 19.35 23 12C23 5.925 18.075 1 12 1Z" fill="currentColor"/>
+              <path d="M8.9 13.1C8.3 11.4 9.1 8.8 11.2 8.2C13.3 7.6 15.2 8.9 15.3 10.9C15.4 12.6 14.2 13.8 13.1 14.7C12.4 15.2 12.1 15.9 12 16.7C11.4 15.9 11.1 14.9 11.5 13.9C12.1 12.8 13.3 12.2 13.2 11C13.1 10.1 12.2 9.6 11.3 10C10.3 10.4 10.1 11.8 9.8 13.1C9.6 13.9 9.2 13.9 8.9 13.1Z" fill="#F5F1E8"/>
+            </svg>
+            <span>Test</span>
+          </a>
+        </li>
+        <li>
+          <a href="#refleksi" class="nav-link" data-section="refleksi">
+            <svg class="pin-svg" viewBox="0 0 24 28" fill="none" aria-hidden="true">
+              <path d="M12 1C5.925 1 1 5.925 1 12C1 19.35 12 27 12 27C12 27 23 19.35 23 12C23 5.925 18.075 1 12 1Z" fill="currentColor"/>
+              <path d="M8.9 13.1C8.3 11.4 9.1 8.8 11.2 8.2C13.3 7.6 15.2 8.9 15.3 10.9C15.4 12.6 14.2 13.8 13.1 14.7C12.4 15.2 12.1 15.9 12 16.7C11.4 15.9 11.1 14.9 11.5 13.9C12.1 12.8 13.3 12.2 13.2 11C13.1 10.1 12.2 9.6 11.3 10C10.3 10.4 10.1 11.8 9.8 13.1C9.6 13.9 9.2 13.9 8.9 13.1Z" fill="#F5F1E8"/>
+            </svg>
+            <span>Refleksi</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ================= HERO / LANDING PAGE (WARM CREAM) ================= -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <!-- <p class="eyebrow">Praktikum Proyek UAS · Perancangan UI/UX</p> -->
+        <h1 class="hero-title">
+          Find What You Need, Nearby
+        </h1>
+
+        <svg class="hero-wave" width="144" height="14" viewBox="0 0 140 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M2 7C9 1 16 1 23 7C30 13 37 13 44 7C51 1 58 1 65 7C72 13 79 13 86 7C93 1 100 1 107 7C114 13 121 13 128 7C131 4.5 135 3.5 138 5" stroke="#75070C" stroke-width="2.8" stroke-linecap="round" />
+        </svg>
+
+        <p class="hero-desc">
+          <strong>Needly</strong> mempertemukan pelaku UMKM
+          sekitar Madiun dengan pembeli lokal melalui katalog produk, harga transparan, lokasi,
+          jam operasional, dan kontak penjual dalam satu tempat.
+        </p>
+        <!-- <p class="hero-desc">
+          Halaman ini mendokumentasikan
+          seluruh proses perancangan kami dengan metode Design Thinking.
+        </p> -->
+
+        <div class="hero-buttons">
+          <a href="#prototype" class="btn btn-primary">Coba prototype</a>
+          <a href="#profil" class="btn-link">Mulai perjalanan</a>
+        </div>
+
+        <!-- <div class="hero-meta">
+          <div class="meta-item">
+            <span class="meta-label">Metode</span>
+            <span class="meta-value">Design Thinking</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Tim</span>
+            <span class="meta-value">Kelompok 3 · 3B TRPL</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Penyusun</span>
+            <span class="meta-value">Lathifah Widya Zahra</span>
+          </div>
+        </div> -->
+      </div>
+
+      <div class="hero-visual">
+        <div class="logo-stage">
+          <div class="logo-orbit"></div>
+          <div class="hero-brand-stack">
+            <img src="assets/Logo.png" alt="Logo Needly" class="hero-logo-full" />
+            <img src="assets/Needly.png" alt="Needly" class="hero-wordmark-img" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 1. PROFIL PROYEK (WHITE) ================= -->
+  <section id="profil" class="section section-white">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">1. Tentang Needly</h2>
+        <div class="title-bar"></div>
+        <!-- <p class="section-lead">Bukan sekadar katalog. Needly hadir sebagai jembatan antara usaha lokal dan pembeli di sekitarnya</p> -->
+        <p class="section-subtitle">
+          Bukan sekadar katalog. Needly hadir sebagai jembatan antara usaha lokal dan pembeli di sekitarnya
+        </p>
+      </div>
+
+      <div class="grid-3 mb-32">
+        <div class="card card-accent">
+          <span class="card-label">MASALAH AWAL</span>
+          <h3>Informasi tersebar, peluang terlewat</h3>
+          <!-- <p><strong>NIM:</strong> 254311035 · Kelas 3B TRPL</p> -->
+          <ul class="clean-list">
+            <li>Promosi UMKM masih tersebar &amp; dan tidak lengkap. </li>
+            <li>Penjual ragu bergabung dengan marketplace besar. </li>
+            <li>Pembeli sering ragu karena info tidak sinkron (harga, katalog, lokasi, jam buka). </li>
+          </ul>
+        </div>
+
+        <div class="card card-accent">
+          <span class="card-label">SASARAN PENGGUNA</span>
+          <h3>Penjual &amp; pembeli lokal</h3>
+          <ul class="clean-list">
+            <li>UMKM Madiun: kuliner, jajanan rumahan, jasa, kerjinan, &amp; elektronik.</li>
+            <li>Pembeli lokal: mahasiswa &amp; masyarakat sekitar.</li>
+          </ul>
+        </div>
+
+        <div class="card card-accent">
+          <span class="card-label">TUJUAN</span>
+          <h3>Satu tempat, serba pasti</h3>
+          <ul class="clean-list">
+            <li>Katalog produk, harga transparan, lokasi &amp; jam operasionnal dalam satu tempat.</li>
+            <li>Narahubung penjual tersedia dalam satu klik.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- <div class="card">
+        <span class="card-label">TIM KELOMPOK 3 (3B TRPL) &amp; KONTRIBUSI</span>
+        <div class="team-grid">
+          <div class="team-item">
+            <strong>Nadya Nur Kamila (254311033)</strong>
+            <span class="team-role">Menyusun panduan wawancara Praktikum 2, melaksanakan wawancara UMKM &amp; konsumen, serta merangkum temuan fase Empathize.</span>
+          </div>
+          <div class="team-item">
+            <strong>Viola Puspa Kirana (254311034)</strong>
+            <span class="team-role">Mengolah temuan riset menjadi Affinity Mapping, User Persona, Customer Journey Map, Competitor Analysis, dan Information Architecture.</span>
+          </div>
+          <div class="team-item is-owner">
+            <strong>Lathifah Widya Zahra (254311035)</strong>
+            <span class="team-role">Merancang UI Kit Needly (palet marun–kuning–krem), menyusun wireflow kelompok, serta membangun prototipe interaktif 39 layar Pembeli &amp; Penjual.</span>
+          </div>
+          <div class="team-item">
+            <strong>Tiara Maya Lestari (254311037)</strong>
+            <span class="team-role">Memfasilitasi perumusan HMW, sesi brainstorming, sketsa desain awal, dot voting fitur MVP, serta penautan interaksi antarlayar di Figma.</span>
+          </div>
+          <div class="team-item">
+            <strong>Wahyu Zizi Febriani R. (254311039)</strong>
+            <span class="team-role">Menyusun skenario Usability Testing, mencatat observasi &amp; perhitungan skor SUS, serta mendokumentasikan perbandingan revisi desain.</span>
+          </div>
+        </div>
+      </div> -->
+    </div>
+  </section>
+
+  <!-- ================= BLOK KONTRAS: MENGAPA NEEDLY? (MAROON) ================= -->
+  <section class="section section-maroon">
+    <div class="container grid-2 align-center">
+      <div>
+        <!-- <span class="section-kicker kicker-light">Latar Belakang &amp; Masalah Awal</span> -->
+        <h2 class="section-title text-left text-light">Bagaimana Needly dirancang?</h2>
+        <p class="text-light-muted mt-16 story-callout">
+          Setiap fitur dan tampilan pada Needly tidak dibuat dari asumsi. Seluruh keputusan desain disusun bertahap dengan metode Design Thingking, dari cerita nyata pelaku UMKM dan pembeli lokal di sekitar Madiun.
+        </p>
+        <!-- <p class="text-light-muted mt-16 story-callout">
+          Di sisi calon pembeli, mahasiswa dan masyarakat sekitar kerap ragu berkunjung karena
+          daftar menu, harga, alamat, dan jam buka usaha tersebar di berbagai aplikasi serta sering
+          tidak sesuai kondisi sebenarnya di lapangan.
+        </p> -->
+      </div>
+
+      <div class="maroon-box">
+        <span class="card-label label-gold">ALUR STUDI KASUS</span>
+        <ul class="goal-list">
+          <li>
+            <span class="goal-num">01</span>
+            <div>
+              <strong>Riset &amp; Pemataan Masalah</strong>
+              <p>Wawancara mendalam dengan pelaku UMKM dan pembeli lokal yang diolah melalui Afinity Mapping, User Persona, Customer Journey Map, serta perumusan Problem Statemnet dan How Might We.</p>
+            </div>
+          </li>
+          <li>
+            <span class="goal-num">02</span>
+            <div>
+              <strong>Ideasi &amp; perancangan</strong>
+              <p>Eksplorasi solusi melalui brainstorming, sketsa desain, dan dot voting, yang kemudian dituangkan ke dalam flowchart, wireframe, wireflow, UI Kit, hingga prototipe interaktif.</p>
+            </div>
+          </li>
+          <li>
+            <span class="goal-num">03</span>
+            <div>
+              <strong>Pengujian &amp; revisi</strong>
+              <p>Evaluasi langsung terhadap prototipe interaktif untuk menemukan hambatan pengguna dan menyempurnakan alur desain</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 2. EMPATHIZE (WARM CREAM) ================= -->
+  <section id="empathize" class="section section-cream">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">2. Empathize</h2>
+        <div class="title-bar"></div>
+        <!-- <p class="section-lead">Memahami Kebutuhan &amp; Kesulitan Pengguna</p> -->
+        <p class="section-subtitle">
+        Mendengarkan langsung cerita 3 pelaku UMKM dan 2 pembeli di sekitar Madiun &amp; Magetan untuk memetakan kebutuhan dan kendala nyata di lapangan.
+        </p>
+      </div>
+
+      <div class="grid-2 mb-24">
+        <div class="card card-accent">
+          <span class="card-label">PARTISIPAN &amp; METODE RISET</span>
+          <ul class="clean-list">
+            <li><strong>Partisipan:</strong> 
+              <ul>
+                <li>3 Pelaku UMKM dengan karakter usaha berbeda (kuliner, jasa jaringan, toko servis &amp; sparepart HP)</li>
+                <li>2 Pembeli lokal: mahasiswa aktif di sekitar Madiun yang rutin mencari kebutuhan harian dan tempat makan di UMKM lokal.</li>
+              </ul>
+            </li>
+            <li><strong>Metode:</strong> Wawancara mendalam semi-terstruktur dan pencatatan observasi langsung terhadap kebiasaan promosi serta pencarian usaha lokal.</li>
+          </ul>
+        </div>
+
+        <div class="card card-accent">
+          <span class="card-label">TEMUAN UTAMA</span>
+          <ul class="clean-list">
+            <li><strong>Informasi &amp; katalog tidak lengkap:</strong> Pembeli membutuhkan nama usaha, kategori, foto produk, dan harga yang pasti dalam satu tempat agar tidak ragu sebelum membeli.</li>
+            <li><strong>Ketidakpastian lokasi &amp; jam operasional:</strong> Informasi jam buka antar platform yang sering berbeda sehingga pembeli kecewa saat datang ke tempat tutup, sementara penjual tergangggu saat pelanggan datang mepet jam tutup.</li>
+            <li><strong>Operasional &amp; komunikasi:</strong> UMKM mandiri butuh alur promosi yang praktis tanpa sistem pesanan rumit, sedangkan pembeli menginginkan tombol kontak penjual langsung untuk berkomunikasi.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="figma-wrapper mb-48">
+        <!-- <div class="figma-toolbar">
+          <a
+            href="https://www.figma.com/design/CSuqOy2rTqATKelXKvE1z5/Empathize?node-id=0-1&t=Hqun0IqzEPEmzHqi-1"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="figma-open"
+          >Buka layar penuh ↗</a>
+        </div> -->
+        <div class="figma-frame">
+          <iframe
+            src="https://embed.figma.com/design/CSuqOy2rTqATKelXKvE1z5/Empathize?node-id=0-1&embed-host=share"
+            title="Empathize Figma Board"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card card-accent">
+          <span class="card-label">RINGKASAN OBSERVASI (Pelaku UMKM )</span>
+          <ul class="clean-list">
+            <li><strong>Narasumber 1 · Kuliner mandiri:</strong> Fokus menjaga konsistensi rasa dan berjualan sendiri sejak pagi, sehingga membutuhkan cara promosi yang ringan dan siap pakai tanpa menyita waktu produksi maupun memicu risiko keteteran..</li>
+            <li><strong>Narasumber 2 · Karyawan jasa jaringan:</strong> Menjalankan operasional sambil kuliah tanpa media sosial kantor; kerap menghadapi pelanggan baru yang keliru alamat dan mengira layanan buka 24 jam..</li>
+            <li><strong>Narasumber 3 · Owner servis &amp; sparepart HP:</strong> Aktif membuat konten harian di TikTok setelah berhenti dari Shopee karena potongan yang kurang menguntungkan; terkendala pembeli yang datang saat jam tutup, persaingan harga, serta risiko bukti transfer palsu.</li>
+          </ul>
+        </div>
+
+        <div class="card card-accent">
+          <span class="card-label">RINGKASAN OBSERVASI(2 NARASUMBER · DISAMARKAN)</span>
+          <ul class="clean-list">
+            <li><strong>Narasumber 4 · Mahasiswa:</strong> Teliti membandingkan lokasi, harga, foto produk, dan ulasan sebelum membeli, namun sering merasa ragu saat daftar menu tidak tercantum atau status buka di Google Maps berbeda dengan kondisi asli.</li>
+            <li><strong>Narasumber 5 · Mahasiswa:</strong> Mengandalkan kombinasi TikTok, Instagram, dan Google Maps untuk mencari UMKM dekat kampus yang terjangkau, tetapi merasa repot karena informasi tersebar di banyak aplikasi dan harus bertanya manual lewat WhatsApp/DM hanya untuk memastikan harga.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="highlight-box mt-24">
+        <strong>Keterkaitan Temuan ke Fase Define:</strong>
+        <p class="mt-8">
+          Akar masalahnya bukan soal ketiadaan layanan pesan-antar. Dari Pengalaman Pengguna dan User Journey Map 5 narasumber, terlihat dua celah utama: informasi usaha (katalog, harga, lokasi, jam buka) masih tersebar dan jarang diperbarui, sementara UMKM butuh media promosi lokal yang ringan tanpa sistem pesanan otomatis maupun potongan komisi. Kedua temuan inilah yang menjadi pijakan utama di tahap Define
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 3. DEFINE (WHITE) ================= -->
+  <section id="define" class="section section-white">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">3. Define</h2>
+        <div class="title-bar"></div>
+        <p class="section-subtitle">
+          Mengolah temuan dari 5 narasumber (3 pelaku UMKM dan 2 pembeli) melalui Affinity Mapping, User Persona, dan analisis kompetitor untuk merumuskan fokus masalah utama.
+        </p>
+      </div>
+
+      <div class="grid-2 mb-24">
+        <div class="card card-accent">
+          <span class="card-label">PROBLEM STATEMENT</span>
+          <p class="quote-text">
+            “Pelaku UMKM di sekitar Madiun &amp; Magetan membutuhkan wadah promosi digital yang ringan
+            tanpa sistem pesanan otomatis maupun potongan komisi, sementara pembeli lokal membutuhkan satu
+            sumber informasi yang lengkap dan terbarui mengenai katalog produk, harga, lokasi, serta status
+            jam operasional agar tidak ragu berbelanja di usaha sekitar.”
+          </p>
+        </div>
+
+        <div class="card card-accent">
+          <span class="card-label">HOW MIGHT WE (HMW)</span>
+          <ol class="numbered-list">
+            <li>Bagaimana kita dapat memudahkan pelaku UMKM mempromosikan produk dan penawarannya agar dikenal lebih luas oleh calon pembeli?</li>
+            <li>Bagaimana kita dapat membantu pembeli menemukan produk atau jasa UMKM dengan cepat serta mengetahui detail produk dan harganya dengan jelas sebelum membeli?</li>
+            <li>Bagaimana kita dapat membantu pembeli datang ke UMKM pada tempat dan waktu yang tepat?</li>
+            <li>Bagaimana kita dapat menyederhanakan cara pembeli bertanya, memesan, dan membayar dalam satu tempat sekaligus membangun rasa percaya terhadap informasi dan transaksi di UMKM?</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="card mb-48">
+        <span class="card-label">PRIORITAS MASALAH &amp; ALASAN PEMILIHAN</span>
+        <ul class="clean-list">
+          <li><strong>Prioritas 1:</strong> Informasi usaha tersebar &amp; tidak terbarui. <em>(Alasan: memicu keraguan pembeli sekaligus keluhan salah alamat dan kunjungan di jam tutup pada penjual)</em></li>
+          <li><strong>Prioritas 2:</strong> Media promosi lokal yang ringan.<em>(Alasan: UMKM skala kecil maupun mandiri dapat tampil di platform digital tanpa memprioritaskan fitur checkout atau kurir otomatis)</em></li>
+          <li><strong>Prioritas 3:</strong> Kredibilitas informasi &amp; rasa percaya pengguna. <em>(Alasan: pembeli membutuhkan ulasan pelanggan sebelum memutuskan membeli, sementara pelaku UMKM khawatir terhadap ulasan buruk tak berdasar maupun penipuan bukti transfer)</em></li>
+        </ul>
+      </div>
+
+      <div class="figma-wrapper">
+        <div class="figma-frame">
+          <iframe
+            src="https://embed.figma.com/design/9jBWgMukTaao6FBnL46rkh/Define?node-id=0-1&embed-host=share"
+            title="Define Figma Board"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4. IDEATE (WARM CREAM) ================= -->
+  <section id="ideate" class="section section-cream">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">4. Ideate</h2>
+        <div class="title-bar"></div>
+        <p class="section-subtitle">
+          Mengubah 4 pertanyaan How Might We menjadi gagasan fitur, pemetaan prioritas, hingga sketsa tata letak awal aplikasi Needly.
+        </p>
+      </div>
+
+      <div class="grid-3 mb-48">
+        <div class="card card-accent">
+          <span class="card-label">01 · BRAINSTORMING</span>
+          <h3>Eksplorasi Gagasan dari HMW</h3>
+          <ul class="clean-list">
+            <li> Mengumpulkan ide fitur untuk menjawab tiap pertanyaan HMW, mulai dari halaman profil usaha, katalog & harga jelas, pin lokasi, status buka/tutup, kontak WhatsApp, hingga ulasan pelanggan.</li>
+            <li> Seluruh gagasan difokuskan pada dua kebutuhan utama: kemudahan promosi bagi UMKM dan kejelasan informasi bagi pembeli</li>
+          </ul>
+        </div>
+
+        <div class="card card-accent">
+          <span class="card-label">02 · PRIORITIZATION IDEA</span>
+          <h3>Menentukan Fitur Utama (Impact vs Effort)</h3>
+           <ul class="clean-list">
+            <li> Menggunakan matriks Impact vs Effort untuk menyaring ide yang paling berdampak dan realistis dikerjakan lebih dulu.</li>
+            <li> Prioritas Utama (High Impact, Low Effort): halaman katalog usaha, kategori (makanan, minuman, jasa, barang), harga tiap produk, pencarian usaha/produk, info promo, daftar UMKM populer, serta detail lengkap (kontak, pembayaran, lokasi, jam buka, rating).</li>
+            <li> Ditunda / Tahap Lanjut (High Effort): filter lokasi & harga, template caption promosi, serta fitur simpan favorit & riwayat</li>  
+          </ul>
+        </div>
+
+        <div class="card card-accent">
+          <span class="card-label">03 · SKETSA DESAIN</span>
+          <h3>Eksplorasi Tata Letak Awal</h3>
+          <p>
+           Menuangkan fitur prioritas ke dalam sketsa kasar untuk menguji penempatan informasi sebelum masuk ke wireframe digital.
+          </p>
+        </div>
+      </div>
+
+      <div class="figma-wrapper">
+        <div class="figma-frame">
+          <iframe
+            src="https://embed.figma.com/design/AS7ASCBw3ZbmOf1XQNmdUk/Ideate?node-id=0-1&embed-host=share"
+            title="Ideate Figma Board"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 5. PROTOTYPE (MAROON) ================= -->
+  <section id="prototype" class="section section-maroon">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title text-light">5. Prototype</h2>
+        <div class="title-bar bar-gold"></div>
+        <p class="section-subtitle text-light-muted">
+          Mengubah ide prioritas menjadi alur nyata—mulai dari wireflow, wireframe, UI kit, hingga prototipe interaktif yang siap dicoba.        </p>
+      </div>
+
+      <!-- <div class="grid-3 mb-48">
+        <div class="maroon-card">
+          <span class="card-label label-gold">WIREFLOW &amp; IA</span>
+          <h3>Alur Dual-Role</h3>
+          <p>
+            Navigasi dibagi tegas sejak pendaftaran: <strong>Mode Pembeli</strong> (Beranda,
+            Pencarian, 4 Kategori, Promo, Detail Usaha/Produk, Favorit, Profil) dan <strong>Mode
+            Penjual</strong> (Onboarding 3 tahap, Tambah Usaha 1/2, Tambah Produk 2/2, Beranda
+            Penjual, Kelola Usaha, Profil).
+          </p>
+        </div>
+        <div class="maroon-card">
+          <span class="card-label label-gold">WIREFRAME</span>
+          <h3>Hierarki Informasi Layar</h3>
+          <p>
+            Menata keterbacaan pada layar mobile agar 4 informasi utama (foto produk, jarak km,
+            harga, dan status buka) langsung terlihat tanpa harus menggulir panjang, serta membagi
+            formulir penjual dengan progress bar agar tidak melelahkan.
+          </p>
+        </div>
+        <div class="maroon-card">
+          <span class="card-label label-gold">UI KIT</span>
+          <h3>Sistem Desain Needly</h3>
+          <p>
+            Menggunakan palet hangat khas Needly: Primary Maroon (<code>#75070C</code>), Golden
+            Accent (<code>#FAD54A</code>) untuk CTA &amp; badge harga, Soft Cream (<code>#FFFBE5</code>),
+            status Buka hijau (<code>#4C6B14</code>), serta 4 warna pastel kategori agar mudah
+            dibedakan secara visual.
+          </p>
+        </div>
+      </div> -->
+
+      <div class="proto-tabs" role="tablist" aria-label="Pilihan artefak Figma Prototype">
+        <button
+          type="button"
+          class="proto-tab active"
+          role="tab"
+          aria-selected="true"
+          data-embed="https://embed.figma.com/proto/mL9DeIzoxEUqTppwuOXwzn/254311035---Prototype?node-id=1-107&p=f&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A107&embed-host=share"
+          data-title="Prototipe Interaktif Needly"
+        >
+          Prototipe Interaktif
+        </button>
+        <button
+          type="button"
+          class="proto-tab"
+          role="tab"
+          aria-selected="false"
+          data-embed="https://embed.figma.com/design/mL9DeIzoxEUqTppwuOXwzn/254311035---Prototype?node-id=0-1&embed-host=share"
+          data-title="Layar Prototype Needly"
+        >
+          Layar Prototype
+        </button>
+        <button
+          type="button"
+          class="proto-tab"
+          role="tab"
+          aria-selected="false"
+          data-embed="https://embed.figma.com/design/Vq2hUsdpdKfAc115ZzPzY0/254311035---UI-Kit?node-id=0-1&embed-host=share"
+          data-title="UI Kit Needly"
+        >
+          UI Kit
+        </button>
+        <button
+          type="button"
+          class="proto-tab"
+          role="tab"
+          aria-selected="false"
+          data-embed="https://embed.figma.com/design/3MpseLw0TQwKTqsczPQo3B/Flowchart--wireframe--wireflow?node-id=0-1&embed-host=share"
+          data-title="Wireflow &amp; Wireframe Kelompok"
+        >
+          Wireflow &amp; Wireframe
+        </button>
+        <button
+          type="button"
+          class="proto-tab"
+          role="tab"
+          aria-selected="false"
+          data-embed="https://embed.figma.com/design/JDU1AUnEUd8g3WLizXW7QV/Information-Architecture?node-id=0-1&embed-host=share"
+          data-title="Information Architecture Needly"
+        >
+          Information Architecture
+        </button>
+      </div>
+
+      <div class="figma-wrapper figma-dark mb-32">
+        <div class="figma-frame figma-frame-tall">
+          <iframe
+            id="proto-embed-iframe"
+            src="https://embed.figma.com/proto/mL9DeIzoxEUqTppwuOXwzn/254311035---Prototype?node-id=1-107&p=f&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A107&embed-host=share"
+            title="Prototipe Interaktif Needly"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+
+      <div class="center-cta mb-48">
+        <a
+          href="https://www.figma.com/proto/mL9DeIzoxEUqTppwuOXwzn/254311035---Prototype?node-id=1-107&p=f&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A107"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-lg"
+        >
+          Coba Prototipe Interaktif di Figma ↗
+        </a>
+        <!-- <div class="proto-links">
+          <span>Buka file di Figma:</span>
+          <a href="https://www.figma.com/design/3MpseLw0TQwKTqsczPQo3B/Flowchart--wireframe--wireflow?node-id=0-1&t=L2yNvHiYJWcFZvMJ-1" target="_blank" rel="noopener noreferrer">Wireflow &amp; Wireframe ↗</a>
+          <a href="https://www.figma.com/design/JDU1AUnEUd8g3WLizXW7QV/Information-Architecture?node-id=0-1&t=kys0OmLQVyUwq0uo-1" target="_blank" rel="noopener noreferrer">Information Architecture ↗</a>
+          <a href="https://www.figma.com/design/Vq2hUsdpdKfAc115ZzPzY0/254311035---UI-Kit?node-id=0-1&t=Aqrh8604oEFdINaB-1" target="_blank" rel="noopener noreferrer">UI Kit ↗</a>
+          <a href="https://www.figma.com/design/mL9DeIzoxEUqTppwuOXwzn/254311035---Prototype?node-id=0-1&t=1ZibQPpfj1snxOLM-1" target="_blank" rel="noopener noreferrer">File Prototype ↗</a>
+        </div> -->
+      </div>
+
+      <div class="maroon-box">
+        <span class="card-label label-gold">SKENARIO UTAMA</span>
+        <h3 class="scenario-title">
+          Menemukan UMKM lokal, mengecek kejelasan harga &amp; jam buka, lalu menyimpan pilihan untuk dihubungi.
+        </h3>
+        <p class="text-light-muted mt-8">
+          Seorang pembeli ingin mencari produk UMKM terdekat tanpa harus
+          berpindah-pindah aplikasi antara media sosial dan Google Maps.
+        </p>
+
+        <div class="scenario-divider"></div>
+
+        <span class="card-label label-gold">URUTAN LAYAR</span>
+        <div class="scenario-flow mt-12">
+          <!-- Langkah 01 -->
+          <div class="flow-step">
+            <div class="flow-step-info">
+              <div class="flow-step-head">
+                <span class="goal-num">01</span>
+                <div>
+                  <h4>Beranda Pembeli</h4>
+                  <span class="flow-step-code">05-Beranda pembeli</span>
+                </div>
+              </div>
+              <p class="text-light-muted mt-8">
+                Pembeli langsung melihat lokasi sekitar, promo yang sedang berlaku, serta akses
+                cepat ke kolom pencarian dan 4 kategori utama (Makanan, Minuman, Kerajinan, Jasa).
+              </p>
+            </div>
+            <div class="flow-screens">
+              <figure class="flow-screen-item">
+                <img src="assets/screens/05-Beranda pembeli.png" alt="05-Beranda pembeli" loading="lazy" />
+                <figcaption>05 · Beranda pembeli</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- Langkah 02 -->
+          <div class="flow-step">
+            <div class="flow-step-info">
+              <div class="flow-step-head">
+                <span class="goal-num">02</span>
+                <div>
+                  <h4>Pencarian atau Pilih Kategori</h4>
+                  <span class="flow-step-code">06-Pencarian pembeli &rarr; 07-Hasil pencarian / 10–13 Kategori</span>
+                </div>
+              </div>
+              <p class="text-light-muted mt-8">
+                Pembeli mengetik nama produk/usaha atau masuk ke kategori pilihan (misalnya
+                Kategori Kerajinan atau Kategori Minuman) untuk membandingkan opsi terdekat.
+              </p>
+            </div>
+            <div class="flow-screens">
+              <figure class="flow-screen-item">
+                <img src="assets/screens/06-Pencarian pembeli.png" alt="06-Pencarian pembeli" loading="lazy" />
+                <figcaption>06 · Pencarian pembeli</figcaption>
+              </figure>
+              <figure class="flow-screen-item">
+                <img src="assets/screens/07-Hasil pencarian.png" alt="07-Hasil pencarian" loading="lazy" />
+                <figcaption>07 · Hasil pencarian</figcaption>
+              </figure>
+              <figure class="flow-screen-item">
+                <img src="assets/screens/12-Kategori Kerajinan.png" alt="12-Kategori Kerajinan" loading="lazy" />
+                <figcaption>12 · Kategori Kerajinan</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- Langkah 03 -->
+          <div class="flow-step">
+            <div class="flow-step-info">
+              <div class="flow-step-head">
+                <span class="goal-num">03</span>
+                <div>
+                  <h4>Detail Usaha</h4>
+                  <span class="flow-step-code">14-Detail usaha Crachet / 14.1-Detail usaha neso coffe</span>
+                </div>
+              </div>
+              <p class="text-light-muted mt-8">
+                Pembeli mengecek profil usaha, lokasi, status jam operasional, katalog produk,
+                serta akses narahubung penjual dalam satu halaman.
+              </p>
+            </div>
+            <div class="flow-screens">
+              <figure class="flow-screen-item">
+                <img src="assets/screens/14-Detail usaha Crachet.png" alt="14-Detail usaha Crachet" loading="lazy" />
+                <figcaption>14 · Detail usaha Crachet</figcaption>
+              </figure>
+              <figure class="flow-screen-item">
+                <img src="assets/screens/14.1-Detail usaha neso coffe.png" alt="14.1-Detail usaha neso coffe" loading="lazy" />
+                <figcaption>14.1 · Detail usaha neso coffe</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- Langkah 04 -->
+          <div class="flow-step">
+            <div class="flow-step-info">
+              <div class="flow-step-head">
+                <span class="goal-num">04</span>
+                <div>
+                  <h4>Detail Produk</h4>
+                  <span class="flow-step-code">15-Detail produk clayrot keychain / 15.1-Detail produk cinnamon roll</span>
+                </div>
+              </div>
+              <p class="text-light-muted mt-8">
+                Pembeli memastikan foto produk, deskripsi, dan harga pasti sebelum memutuskan
+                berkunjung atau bertanya ke penjual.
+              </p>
+            </div>
+            <div class="flow-screens">
+              <figure class="flow-screen-item">
+                <img src="assets/screens/15-Detail produk clayrot keychain.png" alt="15-Detail produk clayrot keychain" loading="lazy" />
+                <figcaption>15 · Clayrot keychain</figcaption>
+              </figure>
+              <figure class="flow-screen-item">
+                <img src="assets/screens/15.1-Detail produk cinnamon roll.png" alt="15.1-Detail produk cinnamon roll" loading="lazy" />
+                <figcaption>15.1 · Cinnamon roll</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- Langkah 05 -->
+          <div class="flow-step">
+            <div class="flow-step-info">
+              <div class="flow-step-head">
+                <span class="goal-num">05</span>
+                <div>
+                  <h4>Simpan ke Favorit</h4>
+                  <span class="flow-step-code">15-Detail produk ... favorit &rarr; 16-Favorit</span>
+                </div>
+              </div>
+              <p class="text-light-muted mt-8">
+                Pembeli menandai usaha atau produk pilihan ke daftar Favorit agar mudah dibuka
+                kembali kapan saja tanpa perlu mencari ulang.
+              </p>
+            </div>
+            <div class="flow-screens">
+              <figure class="flow-screen-item">
+                <img src="assets/screens/15-Detail produk clayrot keychain favorit.png" alt="15-Detail produk clayrot keychain favorit" loading="lazy" />
+                <figcaption>15 · Produk difavoritkan</figcaption>
+              </figure>
+              <figure class="flow-screen-item">
+                <img src="assets/screens/16-Favorit.png" alt="16-Favorit" loading="lazy" />
+                <figcaption>16 · Favorit</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="scenario-divider"></div>
+
+        <span class="card-label label-gold">ALASAN DI BALIK KEPUTUSAN DESAIN</span>
+        <div class="decision-grid mt-12">
+          <div class="decision-item">
+            <h4>Pencarian &amp; Kategori di Layar Awal</h4>
+            <p class="text-light-muted">
+              Ditempatkan langsung di bagian atas Beranda Pembeli agar pengguna bisa menemukan
+              usaha sesuai kebutuhan dalam 1–2 ketukan, menjawab temuan riset bahwa pembeli
+              membutuhkan pengelompokan kategori yang jelas.
+            </p>
+          </div>
+
+          <div class="decision-item">
+            <h4>Informasi Kunci Disatukan di Detail Usaha &amp; Produk</h4>
+            <p class="text-light-muted">
+              Harga pasti, foto produk, lokasi, dan jam operasional ditampilkan secara transparan
+              di halaman detail agar pembeli tidak lagi ragu atau harus bertanya manual hanya untuk
+              mengetahui harga.
+            </p>
+          </div>
+
+          <div class="decision-item">
+            <h4>Tanpa Alur Checkout Rumit</h4>
+            <p class="text-light-muted">
+              Alur dihentikan pada tahap pengecekan detail, simpan favorit, dan kontak langsung
+              penjual (bukan keranjang belanja/kurir otomatis) agar tetap ringan bagi pelaku UMKM
+              mandiri serta bebas dari potongan komisi.
+            </p>
+          </div>
+
+          <div class="decision-item">
+            <h4>Fitur Favorit sebagai Pengingat Cepat</h4>
+            <p class="text-light-muted">
+              Disediakan agar pembeli yang baru sekadar membandingkan pilihan dapat menyimpan UMKM
+              incaran dan kembali lagi saat sudah siap membeli.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 6. TEST (WHITE) ================= -->
+  <section id="test" class="section section-white">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">6. Test</h2>
+        <div class="title-bar"></div>
+        <p class="section-subtitle">
+          Menguji prototipe secara langsung untuk mengukur kemudahan penggunaan, menemukan hambatan interaksi, dan merumuskan perbaikan desain.
+        </p>
+      </div>
+
+      <!-- Baris 1: Profil Peserta Testing (Foto + Identitas) & Temuan Pengujian -->
+      <div class="grid-2 mb-32">
+        <div class="card card-accent">
+          <span class="card-label">PESERTA PENGUJIAN</span>
+          <div class="tester-card">
+            <div class="tester-photo">
+              <img
+                src="assets/zizi.png"
+                alt="Dokumentasi peserta usability testing Needly"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="tester-photo-placeholder">
+                <span>Slot Foto Peserta Testing</span>
+                <small>Simpan foto di <code>assets/peserta-testing.jpg</code></small>
+              </div>
+            </div>
+
+            <div class="tester-info">
+              <ul class="tester-meta">
+                <!-- Ganti identitas peserta di bawah ini sesuai dokumentasi testing-mu (disarankan disamarkan) -->
+                <li><span>Nama </span><strong> Wahyu Zizi Febriani Raharjo</strong></li>
+                <li><span>Usia &amp; Profesi</span><strong>20 tahun · Mahasiswa Madiun</strong></li>
+                <li><span>Peran Pengujian</span><strong>Penguji Mode Pembeli &amp; Penjual</strong></li>
+                <li><span>Metode</span><strong>Moderated Usability Testing </strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="card card-accent">
+          <span class="card-label">TEMUAN PENGUJIAN</span>
+          <ul class="clean-list">
+            <li><strong>Tugas Berhasil:</strong> Peserta mampu memahami alur pencarian produk, pengecekan detail usaha/harga, serta navigasi dasar di mode pembeli maupun penjual tanpa hambatan berarti.</li>
+            <li><strong>Kesulitan yang Ditemukan:</strong> Pada halaman Profil Pembeli dan Profil Penjual, peserta sempat kesulitan saat mencoba membuka menu Edit Profil dan Keluar karena area klik (<em>tap target</em>) hanya aktif pada bagian ikon di sisi kiri.</li>
+            <li><strong>Masukan Peserta:</strong> Peserta menyarankan agar ikon panah sudut kanan (<code>&gt;</code>) pada setiap baris menu—seperti Edit Profil dan Keluar—turut dijadikan area yang bisa diklik, sehingga interaksi terasa lebih natural dan mudah dijangkau.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Baris 2: Tabel Skenario & Hasil Testing -->
+      <div class="card card-pure mb-32">
+        <span class="card-label">HASIL PENGUJIAN PER SKENARIO (TASK)</span>
+        <div class="table-wrap mt-12">
+          <table class="test-table">
+            <thead>
+              <tr>
+                <th>Task / Skenario</th>
+                <th>Status</th>
+                <th>Catatan</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <strong>T1 — Pencarian &amp; Detail Produk (Pembeli)</strong>
+                  <p class="task-desc">Mencari jajanan atau kerajinan lokal lewat beranda/kategori, mengecek harga &amp; detail usaha, lalu menyimpan ke Favorit.</p>
+                </td>
+                <td><span class="status-badge status-ok">Berhasil</span></td>
+                <td>Alur mudah dipahami dan diselesaikan tanpa hambatan; informasi harga, detail usaha, dan tombol favorit langsung ditemukan.</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>T2 — Tambah Usaha &amp; Produk (Penjual)</strong>
+                  <p class="task-desc">Masuk ke mode penjual lalu melengkapi langkah untuk menambahkan profil usaha beserta satu produk.</p>
+                </td>
+                <td><span class="status-badge status-ok">Berhasil</span></td>
+                <td>Peserta dapat mengikuti tahapan penambahan usaha dan produk dengan lancar tanpa kebingungan pada urutan formulir.</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>T3 — Kelola Akun &amp; Keluar (Pembeli &amp; Penjual)</strong>
+                  <p class="task-desc">Membuka halaman Profil, mengubah data lewat menu Edit Profil, lalu keluar (logout) dari akun.</p>
+                </td>
+                <td><span class="status-badge status-warn">Berhasil dengan Kendala</span></td>
+                <td>Peserta sempat kesulitan membuka menu Edit Profil dan Keluar di halaman Profil Pembeli maupun Penjual karena area klik hanya aktif pada ikon di sisi kiri. Peserta menyarankan agar tanda panah kanan (<code>&gt;</code>) pada baris menu ikut dibuat bisa diklik.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Baris 3: Perbandingan Desain Sebelum & Sesudah Revisi -->
+      <div class="card card-pure">
+        <span class="card-label">PERBANDINGAN DESAIN SEBELUM &amp; SESUDAH REVISI</span>
+        <div class="grid-2 mt-16">
+          <div class="compare-box">
+            <span class="badge-before">Sebelum Revisi</span>
+            <div class="image-slot image-slot-compare">
+              <img
+                src="assets/test-sebelum-revisi.png"
+                alt="Sebelum revisi area klik menu Edit profil hanya aktif di sisi kiri"
+                loading="lazy"
+              />
+            </div>
+            <p class="mt-12">
+              <strong>Kendala Tap Target:</strong> Area klik pada baris menu <em>Edit profil</em>
+              (dan <em>Keluar</em>) di halaman Profil hanya aktif di sisi kiri
+              dan belum mencakup tanda panah kanan (<code>&gt;</code>), sehingga peserta sempat
+              kesulitan saat mengetuk ujung kanan menu.
+            </p>
+          </div>
+
+          <div class="compare-box compare-box-after">
+            <span class="badge-after">Sesudah Revisi</span>
+            <div class="image-slot image-slot-compare">
+              <img
+                src="assets/test-sesudah-revisi.png"
+                alt="Sesudah revisi area klik menu Edit profil diperluas penuh hingga panah kanan"
+                loading="lazy"
+              />
+            </div>
+            <p class="mt-12">
+              <strong>Perbaikan Diterapkan:</strong> Area klik diperluas penuh selebar baris menu
+              hingga mencakup ikon panah kanan (<code>&gt;</code>)
+              pada menu <em>Edit profil</em> dan <em>Keluar</em> di halaman Profil Pembeli maupun
+              Penjual, sehingga interaksi menjadi lebih natural dan mudah dijangkau.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 7. REFLEKSI & HASIL AKHIR (WARM CREAM) ================= -->
+  <section id="refleksi" class="section section-cream">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">7. Refleksi &amp; Hasil Akhir</h2>
+        <div class="title-bar"></div>
+        <p class="section-subtitle">
+          Ringkasan capaian rancangan Needly, pelajaran utama selama proses design thinking, perubahan keputusan desain, dan rencana pengembangan ke depan.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card card-accent">
+          <span class="card-label">HASIL RANCANGAN &amp; PELAJARAN</span>
+          <p>
+            Needly selesai dirancang sebagai prototipe katalog lokal yang ringan bagi pelaku UMKM dan serba jelas bagi pembeli. Dari proses ini, kami belajar bahwa desain yang baik bukan soal menebak fitur apa yang terlihat keren, melainkan keberanian memangkas hal-hal rumit yang justru menghambat pengguna di lapangan.
+          </p>
+        </div>
+
+        <div class="card card-accent">
+          <span class="card-label">PERUBAHAN KEPUTUSAN DESAIN</span>
+          <p>
+            Dari wireflow kelompok (<em>LokalKita</em>) menuju prototipe akhir <strong>Needly</strong>,
+            beberapa keputusan desain disesuaikan agar alur lebih jelas bagi pembeli maupun penjual:
+          </p>
+          <ul class="clean-list mt-8">
+            <li>
+              <strong>Penambahan Layar Onboarding &amp; Pemisahan Pendaftaran:</strong> Pada wireflow
+              awal, pengguna langsung diarahkan ke halaman Masuk/Daftar dalam satu formulir; di
+              prototipe akhir ditambahkan layar onboarding (pembeli &amp; penjual) serta pemisahan
+              alur daftar agar peran pengguna jelas sejak awal.
+            </li>
+            <li>
+              <strong>Promosi Lebih Menonjol &amp; Katalog Grid 2 Kolom:</strong> Info Promo dan
+              Diskon yang semula tersembunyi di dalam Detail Usaha dipindahkan menjadi banner utama
+              di Beranda Pembeli, disertai perubahan daftar produk dari list vertikal menjadi grid 2
+              kolom agar lebih cepat dipindai.
+            </li>
+            <li>
+              <strong>Penambahan Halaman Detail Produk Terpisah:</strong> Selain Detail Usaha,
+              prototipe akhir memisahkan halaman Detail Produk agar foto, deskripsi, dan harga tiap
+              item tampil lebih fokus sebelum pembeli menekan tombol hubungi penjual.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card mt-24">
+        <span class="card-label">PENGEMBANGAN SELANJUTNYA</span>
+        <ul class="clean-list">
+          <li> Mengintegrasikan navigasi rute Google Maps saat alamat diketuk</li>
+          <li> Menyediakan statistik kunjungan profil sederhana di Beranda Penjual</li>
+          <li> Menyinkronkan microcopy layar konfirmasi </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER (IDENTITAS PENYUSUN + INSTAGRAM) ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-profile">
+        <!-- Ganti src ke assets/foto-profil.jpg setelah kamu menaruh fotomu di folder assets/ -->
+        <div class="footer-avatar" aria-label="Foto profil Lathifah Widya Zahra">
+          <img
+            src="assets/foto-profil.jpg"
+            alt="Foto Lathifah Widya Zahra"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <span class="avatar-fallback">LW</span>
+        </div>
+
+        <div class="footer-identity">
+          <strong class="footer-name">Lathifah Widya Zahra</strong>
+          <p class="footer-meta">254311035</p>
+          <div class="footer-socials">
+            <a
+              href="https://www.instagram.com/lathievawz/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span>@lathievawz</span>
+            </a>
+            <!-- <span class="footer-project-tag">Needly · Portofolio UI/UX</span> -->
+          </div>
+        </div>
+      </div>
+
+      <a href="#hero" class="btn-link btn-link-light">↑</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
