@@ -1244,6 +1244,157 @@ body {
   color: rgba(255, 251, 229, 0.72);
 }
 
+/* ================= ANIMASI HALUS & MICRO-INTERACTIONS ================= */
+.navbar {
+  transition: box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.navbar.is-scrolled {
+  box-shadow: 0 6px 24px rgba(88, 3, 7, 0.08);
+}
+
+.scroll-progress {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2.5px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--maroon) 0%, var(--gold) 100%);
+  pointer-events: none;
+  transition: width 0.08s linear;
+}
+
+.nav-link .pin-svg {
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link:hover .pin-svg,
+.nav-link.active .pin-svg {
+  transform: translateY(-1px) scale(1.06);
+}
+
+/* Hover halus pada kartu & blok konten */
+.card,
+.decision-item,
+.flow-step,
+.compare-box {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(88, 3, 7, 0.09);
+}
+
+.decision-item:hover {
+  transform: translateY(-2px);
+  border-color: rgba(250, 213, 74, 0.42);
+}
+
+.flow-step:hover {
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+/* Transisi halus saat pindah tab Figma Prototype */
+#proto-embed-iframe {
+  transition: opacity 0.25s ease;
+}
+
+#proto-embed-iframe.is-switching {
+  opacity: 0.3;
+}
+
+/* Hero entrance lembut saat halaman dibuka */
+@keyframes fadeUpSoft {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-title {
+  animation: fadeUpSoft 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-wave {
+  animation: fadeUpSoft 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both;
+}
+
+.hero-desc {
+  animation: fadeUpSoft 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+}
+
+.hero-buttons {
+  animation: fadeUpSoft 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.22s both;
+}
+
+.hero-visual {
+  animation: fadeUpSoft 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both;
+}
+
+/* Scroll-reveal halus (hanya aktif bila JS siap) */
+.js-anim .reveal {
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease;
+}
+
+.js-anim .reveal:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(16px);
+  will-change: opacity, transform;
+}
+
+.js-anim .reveal.is-visible {
+  opacity: 1;
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.js-anim .reveal.is-visible:hover {
+  transition-duration: 0.26s;
+  transition-delay: 0ms;
+}
+
+.js-anim .section-header .title-bar {
+  transform: scaleX(0.35);
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.12s;
+}
+
+.js-anim .section-header.is-visible .title-bar {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-title,
+  .hero-wave,
+  .hero-desc,
+  .hero-buttons,
+  .hero-visual,
+  .hero-brand-stack {
+    animation: none !important;
+  }
+
+  .js-anim .reveal,
+  .js-anim .section-header .title-bar {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .card:hover,
+  .decision-item:hover,
+  .flow-screen-item img:hover {
+    transform: none !important;
+  }
+}
+
 /* ================= RESPONSIVE ================= */
 @media (max-width: 960px) {
   .hero-grid,

@@ -43,11 +43,16 @@ const protoTabs = document.querySelectorAll(".proto-tab");
 const protoIframe = document.getElementById("proto-embed-iframe");
 
 if (protoTabs.length > 0 && protoIframe) {
+  protoIframe.addEventListener("load", () => {
+    protoIframe.classList.remove("is-switching");
+  });
+
   protoTabs.forEach((tab) => {
     tab.addEventListener("click", () => {
       const nextSrc = tab.dataset.embed;
       if (!nextSrc || protoIframe.getAttribute("src") === nextSrc) return;
 
+      protoIframe.classList.add("is-switching");
       protoIframe.setAttribute("src", nextSrc);
       if (tab.dataset.title) {
         protoIframe.setAttribute("title", tab.dataset.title);
@@ -60,4 +65,66 @@ if (protoTabs.length > 0 && protoIframe) {
       });
     });
   });
+}
+
+// ================= ANIMASI HALUS (SCROLL PROGRESS, NAVBAR SHADOW & REVEAL) =================
+const navbar = document.getElementById("navbar");
+if (navbar) {
+  const progressBar = document.createElement("div");
+  progressBar.className = "scroll-progress";
+  progressBar.setAttribute("aria-hidden", "true");
+  navbar.appendChild(progressBar);
+
+  const updateScrollUI = () => {
+    const scrollTop = window.scrollY || document.documentElement.scrollTop;
+    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = maxScroll > 0 ? Math.min(100, (scrollTop / maxScroll) * 100) : 0;
+
+    progressBar.style.width = `${pct}%`;
+    navbar.classList.toggle("is-scrolled", scrollTop > 16);
+  };
+
+  updateScrollUI();
+  window.addEventListener("scroll", updateScrollUI, { passive: true });
+  window.addEventListener("resize", updateScrollUI, { passive: true });
+}
+
+// Scroll-reveal lembut sekali jalan untuk elemen utama tiap fase
+const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (!prefersReduced && "IntersectionObserver" in window) {
+  document.documentElement.classList.add("js-anim");
+
+  const revealTargets = document.querySelectorAll(
+    ".section-header, .card, .maroon-box, .highlight-box, .figma-wrapper, .flow-step, .decision-item"
+  );
+
+  revealTargets.forEach((el) => {
+    el.classList.add("reveal");
+
+    // Stagger tipis hanya untuk item berdampingan di grid
+    const parent = el.parentElement;
+    if (
+      parent &&
+      (parent.classList.contains("grid-2") ||
+        parent.classList.contains("grid-3") ||
+        parent.classList.contains("decision-grid"))
+    ) {
+      const idx = Array.from(parent.children).indexOf(el);
+      el.style.setProperty("--reveal-delay", `${Math.min(idx, 3) * 70}ms`);
+    }
+  });
+
+  const revealObserver = new IntersectionObserver(
+    (entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          obs.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.08, rootMargin: "0px 0px -40px 0px" }
+  );
+
+  revealTargets.forEach((el) => revealObserver.observe(el));
 }
